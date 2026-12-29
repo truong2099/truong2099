@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Vũ Ngọc Trường — VNT ECOSYSTEM Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="52%" stop-color="#0d152d"/>
+      <stop offset="100%" stop-color="#090e1f"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(945 160) rotate(90) scale(210 260)">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070b18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 60) rotate(35) scale(340 160)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070b18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="diamondGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Base & Grid -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowBlue)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
+
+    <!-- Subtle Bezier Routes -->
+    <path d="M 650 85 C 740 85, 795 148, 865 156" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M 675 162 C 755 162, 795 162, 862 162" stroke="#60a5fa" stroke-opacity="0.34" stroke-width="1.5"/>
+    <path d="M 650 238 C 740 238, 795 178, 865 168" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- Left Content Block -->
+    <g transform="translate(64, 52)">
+      <!-- Status Pill -->
+      <rect x="0" y="0" width="318" height="30" rx="15" fill="#0f1b38" stroke="#2563eb" stroke-opacity="0.45"/>
+      <circle cx="18" cy="15" r="4.5" fill="#22c55e"/>
+      <circle cx="18" cy="15" r="8.5" fill="#22c55e" fill-opacity="0.22"/>
+      <text x="34" y="19.5" fill="#bfdbfe" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">VNT ECOSYSTEM · ONLINE 24/7</text>
+
+      <!-- Name & Headline -->
+      <text x="0" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">Vũ Ngọc Trường</text>
+
+      <!-- Role Tagline -->
+      <text x="2" y="128" fill="#7dd3fc" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15.5" font-weight="600" letter-spacing="0.4">Full-Stack Web · 3D Interactive UI · Automation APIs · AI Skills</text>
+
+      <!-- Concise Summary -->
+      <text x="2" y="164" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+        Founder @ VNT ECOSYSTEM — building 24/7 automated digital platforms,
+      </text>
+      <text x="2" y="187" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+        3D web hubs, SIM OTP REST APIs &amp; reusable open-source AI agent toolkits.
+      </text>
+
+      <!-- Bottom Quick Chips -->
+      <g transform="translate(0, 206)">
+        <rect x="0" y="0" width="160" height="32" rx="10" fill="#111c3a" stroke="#334155"/>
+        <text x="16" y="20.5" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">🌐 ngoctruong.cv</text>
+
+        <rect x="172" y="0" width="182" height="32" rx="10" fill="#111c3a" stroke="#334155"/>
+        <text x="188" y="20.5" fill="#93c5fd" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">🧊 ngoctruong.cv/hub</text>
+
+        <rect x="366" y="0" width="168" height="32" rx="10" fill="#111c3a" stroke="#334155"/>
+        <text x="382" y="20.5" fill="#cbd5e1" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">📍 Thanh Hóa, VN</text>
+      </g>
+    </g>
+
+    <!-- Right 3D Geometric Nexus Visual -->
+    <g transform="translate(955, 160)">
+      <!-- Outer Orbit Rings -->
+      <circle r="118" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+      <ellipse rx="132" ry="52" transform="rotate(-24)" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1.2"/>
+      <ellipse rx="132" ry="52" transform="rotate(24)" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1.2"/>
+
+      <!-- 4 Orbital Diamond Nodes -->
+      <g transform="translate(0, -82)">
+        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+        <text x="0" y="4" text-anchor="middle" fill="#e0f2fe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">AI</text>
+      </g>
+      <g transform="translate(86, 0)">
+        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.2"/>
+        <text x="0" y="4" text-anchor="middle" fill="#dbeafe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">API</text>
+      </g>
+      <g transform="translate(0, 82)">
+        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+        <text x="0" y="4" text-anchor="middle" fill="#ede9fe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">3D</text>
+      </g>
+      <g transform="translate(-86, 0)">
+        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
+        <text x="0" y="4" text-anchor="middle" fill="#d1fae5" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">VPS</text>
+      </g>
+
+      <!-- Central Glowing Core -->
+      <circle r="44" fill="url(#diamondGrad)" stroke="#bfdbfe" stroke-opacity="0.6" stroke-width="1.5"/>
+      <polygon points="0,-28 24,-10 15,22 -15,22 -24,-10" fill="none" stroke="#eff6ff" stroke-opacity="0.72" stroke-width="1.2"/>
+      <polygon points="0,-16 14,10 -14,10" fill="none" stroke="#bae6fd" stroke-opacity="0.85" stroke-width="1"/>
+      <text x="0" y="4" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.2">VNT</text>
+
+      <!-- Floating Sparkles -->
+      <circle cx="-118" cy="-74" r="2.5" fill="#38bdf8"/>
+      <circle cx="122" cy="-64" r="2" fill="#a78bfa"/>
+      <circle cx="108" cy="84" r="2.5" fill="#34d399"/>
+      <circle cx="-102" cy="78" r="2" fill="#60a5fa"/>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="21.25" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+</svg>

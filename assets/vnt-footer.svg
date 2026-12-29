@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none" role="img" aria-label="VNT ECOSYSTEM Footer">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="50%" stop-color="#0f1833"/>
+      <stop offset="100%" stop-color="#070b18"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="96" rx="18" fill="url(#fbg)" stroke="#334155" stroke-opacity="0.6"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#fline)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#f1f5f9" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2">VNT ECOSYSTEM · CRAFTED BY VŨ NGỌC TRƯỜNG (@TRUONG2099)</text>
+  <text x="600" y="69" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Building clean, fast &amp; automated web systems — Open for collaboration &amp; custom projects</text>
+</svg>
