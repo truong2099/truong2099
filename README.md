@@ -4,6 +4,12 @@
   </a>
 
   <br />
+
+  <a href="https://ngoctruong.cv/hub">
+    <img src="./assets/vnt-typing.svg" alt="Live Developer Status Terminal" width="100%" />
+  </a>
+
+  <br />
   <br />
 
   <p>
@@ -22,7 +28,7 @@
   </p>
 </div>
 
----
+<img src="./assets/vnt-wave-divider.svg" alt="" width="100%" />
 
 ### 👋 Giới thiệu nhanh · About Me
 
@@ -47,7 +53,7 @@ Mình là **Vũ Ngọc Trường** — nhà phát triển web tự do & người
 }
 ```
 
----
+<img src="./assets/vnt-wave-divider.svg" alt="" width="100%" />
 
 ### 🚀 Dự án Mã nguồn mở Nổi bật · Featured Open-Source
 
@@ -92,7 +98,7 @@ Mình là **Vũ Ngọc Trường** — nhà phát triển web tự do & người
   </tr>
 </table>
 
----
+<img src="./assets/vnt-wave-divider.svg" alt="" width="100%" />
 
 ### 🌐 Hệ sinh thái VNT ECOSYSTEM (8 Nền tảng Live 24/7)
 
@@ -107,7 +113,7 @@ Mình là **Vũ Ngọc Trường** — nhà phát triển web tự do & người
 | **07** | **VNT Cert (Apple P12)** | Chứng chỉ Apple P12 & hướng dẫn ký cài IPA qua ESign ổn định | [vntcert.click](https://vntcert.click) |
 | **08** | **VNT Portal & 8 IPA** | Cổng liên kết xác thực, hướng dẫn Locket & kho 8 IPA tuyển chọn | [ngoctruong.cv/portal](https://ngoctruong.cv/portal) |
 
----
+<img src="./assets/vnt-wave-divider.svg" alt="" width="100%" />
 
 ### 🧩 Công nghệ & AI Toolchain
 
@@ -137,7 +143,7 @@ Mình là **Vũ Ngọc Trường** — nhà phát triển web tự do & người
   <img src="https://img.shields.io/badge/ChatGPT_%26_Codex-Engineering-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
 </p>
 
----
+<img src="./assets/vnt-wave-divider.svg" alt="" width="100%" />
 
 ### 🤝 Hợp tác & Liên hệ Chính chủ
 

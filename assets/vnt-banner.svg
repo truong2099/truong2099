@@ -1,23 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Vũ Ngọc Trường — VNT ECOSYSTEM Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Vũ Ngọc Trường — VNT ECOSYSTEM Animated Banner">
   <defs>
+    <style>
+      .spin-slow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinCW 28s linear infinite;
+      }
+      .spin-rev {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinCCW 18s linear infinite;
+      }
+      .core-breathe {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: breathe 3.8s ease-in-out infinite;
+      }
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ripple 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .flow-1 {
+        stroke-dasharray: 18 140;
+        animation: flowDash 3.2s linear infinite;
+      }
+      .flow-2 {
+        stroke-dasharray: 22 140;
+        animation: flowDash 2.6s linear infinite 0.5s;
+      }
+      .flow-3 {
+        stroke-dasharray: 18 140;
+        animation: flowDash 3.5s linear infinite 1.1s;
+      }
+      .float-a { animation: floatY 3.6s ease-in-out infinite; }
+      .float-b { animation: floatY 4.1s ease-in-out infinite 0.9s; }
+      .float-c { animation: floatY 3.8s ease-in-out infinite 1.6s; }
+      .float-d { animation: floatY 4.3s ease-in-out infinite 0.4s; }
+      .twinkle-1 { animation: twinkle 2.8s ease-in-out infinite; }
+      .twinkle-2 { animation: twinkle 3.4s ease-in-out infinite 1.1s; }
+      .twinkle-3 { animation: twinkle 2.5s ease-in-out infinite 0.6s; }
+      .twinkle-4 { animation: twinkle 3.9s ease-in-out infinite 1.8s; }
+      .beam-sweep {
+        animation: sweepX 5.5s ease-in-out infinite;
+      }
+      .caret-blink {
+        animation: blink 1.05s steps(2, start) infinite;
+      }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes breathe {
+        0%, 100% { transform: scale(1); opacity: 0.96; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+      @keyframes ripple {
+        0% { transform: scale(0.75); opacity: 0.72; }
+        100% { transform: scale(2.25); opacity: 0; }
+      }
+      @keyframes flowDash {
+        from { stroke-dashoffset: 160; }
+        to { stroke-dashoffset: -40; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweepX {
+        0% { transform: translateX(-340px); opacity: 0; }
+        18% { opacity: 0.95; }
+        82% { opacity: 0.95; }
+        100% { transform: translateX(1260px); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; }
+      }
+    </style>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#070b18"/>
       <stop offset="52%" stop-color="#0d152d"/>
       <stop offset="100%" stop-color="#090e1f"/>
     </linearGradient>
-    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(945 160) rotate(90) scale(210 260)">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.34"/>
-      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.12"/>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(955 160) rotate(90) scale(215 265)">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#070b18" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 60) rotate(35) scale(340 160)">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#070b18" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38bdf8"/>
       <stop offset="50%" stop-color="#60a5fa"/>
       <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="diamondGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#93c5fd"/>
@@ -39,27 +133,33 @@
     <rect width="1200" height="320" fill="url(#glowBlue)"/>
     <rect width="1200" height="320" fill="url(#glowCyan)"/>
 
-    <!-- Top accent bar -->
-    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
+    <!-- Top Accent Bar + Sweeping Shimmer Beam -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)" opacity="0.55"/>
+    <rect class="beam-sweep" x="0" y="0" width="300" height="3.5" fill="url(#beamGrad)"/>
 
-    <!-- Subtle Bezier Routes -->
-    <path d="M 705 85 C 770 85, 810 148, 865 156" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
-    <path d="M 720 162 C 780 162, 815 162, 862 162" stroke="#60a5fa" stroke-opacity="0.34" stroke-width="1.5"/>
-    <path d="M 705 238 C 770 238, 810 178, 865 168" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <!-- Bezier Static Tracks + Animated Glowing Energy Pulses -->
+    <path d="M 705 85 C 770 85, 810 148, 865 156" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5"/>
+    <path class="flow-1" d="M 705 85 C 770 85, 810 148, 865 156" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+
+    <path d="M 720 162 C 780 162, 815 162, 862 162" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path class="flow-2" d="M 720 162 C 780 162, 815 162, 862 162" stroke="#93c5fd" stroke-width="2.4" stroke-linecap="round"/>
+
+    <path d="M 705 238 C 770 238, 810 178, 865 168" stroke="#a78bfa" stroke-opacity="0.18" stroke-width="1.5"/>
+    <path class="flow-3" d="M 705 238 C 770 238, 810 178, 865 168" stroke="#c4b5fd" stroke-width="2.2" stroke-linecap="round"/>
 
     <!-- Left Content Block -->
     <g transform="translate(64, 52)">
-      <!-- Status Pill -->
-      <rect x="0" y="0" width="318" height="30" rx="15" fill="#0f1b38" stroke="#2563eb" stroke-opacity="0.45"/>
+      <!-- Live Status Pill with Expanding Pulse Ring -->
+      <rect x="0" y="0" width="318" height="30" rx="15" fill="#0f1b38" stroke="#2563eb" stroke-opacity="0.48"/>
+      <circle class="pulse-ring" cx="18" cy="15" r="5" fill="#22c55e"/>
       <circle cx="18" cy="15" r="4.5" fill="#22c55e"/>
-      <circle cx="18" cy="15" r="8.5" fill="#22c55e" fill-opacity="0.22"/>
       <text x="34" y="19.5" fill="#bfdbfe" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">VNT ECOSYSTEM · ONLINE 24/7</text>
 
       <!-- Name & Headline -->
       <text x="0" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">Vũ Ngọc Trường</text>
 
-      <!-- Role Tagline -->
-      <text x="2" y="128" fill="#7dd3fc" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="600" letter-spacing="0.3">Full-Stack Web · 3D Interactive UI · Automation APIs · AI Skills</text>
+      <!-- Role Tagline + Inline Blinking Caret -->
+      <text x="2" y="128" fill="#7dd3fc" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.2" font-weight="600" letter-spacing="0.25">Full-Stack Web · 3D Interactive UI · Automation APIs · AI Skills <tspan class="caret-blink" fill="#38bdf8">▌</tspan></text>
 
       <!-- Concise Summary -->
       <text x="2" y="164" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
@@ -82,42 +182,69 @@
       </g>
     </g>
 
-    <!-- Right 3D Geometric Nexus Visual -->
+    <!-- Right Animated 3D Geometric Nexus Visual -->
     <g transform="translate(955, 160)">
-      <!-- Outer Orbit Rings -->
-      <circle r="118" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
-      <ellipse rx="132" ry="52" transform="rotate(-24)" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1.2"/>
-      <ellipse rx="132" ry="52" transform="rotate(24)" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1.2"/>
+      <!-- Rotating Outer Radar Ring -->
+      <circle class="spin-slow" r="118" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="5 7"/>
+      <circle class="spin-rev" r="64" stroke="#93c5fd" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 6"/>
 
-      <!-- 4 Orbital Diamond Nodes -->
+      <!-- 3D Orbital Paths with Orbiting Glowing Electrons -->
+      <g transform="rotate(-24)">
+        <ellipse rx="132" ry="52" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1.2"/>
+        <circle r="3.6" fill="#38bdf8">
+          <animateMotion dur="5.8s" repeatCount="indefinite" path="M -132 0 A 132 52 0 1 0 132 0 A 132 52 0 1 0 -132 0"/>
+        </circle>
+      </g>
+      <g transform="rotate(24)">
+        <ellipse rx="132" ry="52" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.2"/>
+        <circle r="3.2" fill="#c4b5fd">
+          <animateMotion dur="6.8s" repeatCount="indefinite" path="M 132 0 A 132 52 0 1 1 -132 0 A 132 52 0 1 1 132 0"/>
+        </circle>
+      </g>
+
+      <!-- 4 Levitating Orbital Diamond Nodes -->
       <g transform="translate(0, -82)">
-        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
-        <text x="0" y="4" text-anchor="middle" fill="#e0f2fe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">AI</text>
+        <g class="float-a">
+          <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#38bdf8" stroke-opacity="0.68" stroke-width="1.3"/>
+          <text x="0" y="4" text-anchor="middle" fill="#e0f2fe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">AI</text>
+        </g>
       </g>
       <g transform="translate(86, 0)">
-        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.2"/>
-        <text x="0" y="4" text-anchor="middle" fill="#dbeafe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">API</text>
+        <g class="float-b">
+          <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#60a5fa" stroke-opacity="0.68" stroke-width="1.3"/>
+          <text x="0" y="4" text-anchor="middle" fill="#dbeafe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">API</text>
+        </g>
       </g>
       <g transform="translate(0, 82)">
-        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
-        <text x="0" y="4" text-anchor="middle" fill="#ede9fe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">3D</text>
+        <g class="float-c">
+          <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#a78bfa" stroke-opacity="0.68" stroke-width="1.3"/>
+          <text x="0" y="4" text-anchor="middle" fill="#ede9fe" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">3D</text>
+        </g>
       </g>
       <g transform="translate(-86, 0)">
-        <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
-        <text x="0" y="4" text-anchor="middle" fill="#d1fae5" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">VPS</text>
+        <g class="float-d">
+          <rect x="-22" y="-22" width="44" height="44" rx="10" transform="rotate(45)" fill="#0f1b38" stroke="#34d399" stroke-opacity="0.68" stroke-width="1.3"/>
+          <text x="0" y="4" text-anchor="middle" fill="#d1fae5" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">VPS</text>
+        </g>
       </g>
 
-      <!-- Central Glowing Core -->
-      <circle r="44" fill="url(#diamondGrad)" stroke="#bfdbfe" stroke-opacity="0.6" stroke-width="1.5"/>
-      <polygon points="0,-28 24,-10 15,22 -15,22 -24,-10" fill="none" stroke="#eff6ff" stroke-opacity="0.72" stroke-width="1.2"/>
-      <polygon points="0,-16 14,10 -14,10" fill="none" stroke="#bae6fd" stroke-opacity="0.85" stroke-width="1"/>
-      <text x="0" y="4" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.2">VNT</text>
+      <!-- Central Breathing Glowing Core + Rotating Wireframe -->
+      <g class="core-breathe">
+        <circle r="44" fill="url(#diamondGrad)" stroke="#bfdbfe" stroke-opacity="0.7" stroke-width="1.6"/>
+        <g class="spin-slow">
+          <polygon points="0,-29 25,-10 16,23 -16,23 -25,-10" fill="none" stroke="#eff6ff" stroke-opacity="0.75" stroke-width="1.2"/>
+        </g>
+        <g class="spin-rev">
+          <polygon points="0,-17 15,11 -15,11" fill="none" stroke="#bae6fd" stroke-opacity="0.88" stroke-width="1.1"/>
+        </g>
+        <text x="0" y="4.5" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="800" letter-spacing="1.4">VNT</text>
+      </g>
 
-      <!-- Floating Sparkles -->
-      <circle cx="-118" cy="-74" r="2.5" fill="#38bdf8"/>
-      <circle cx="122" cy="-64" r="2" fill="#a78bfa"/>
-      <circle cx="108" cy="84" r="2.5" fill="#34d399"/>
-      <circle cx="-102" cy="78" r="2" fill="#60a5fa"/>
+      <!-- Twinkling Sparkles -->
+      <circle class="twinkle-1" cx="-118" cy="-74" r="2.6" fill="#38bdf8"/>
+      <circle class="twinkle-2" cx="122" cy="-64" r="2.2" fill="#a78bfa"/>
+      <circle class="twinkle-3" cx="108" cy="84" r="2.6" fill="#34d399"/>
+      <circle class="twinkle-4" cx="-102" cy="78" r="2.2" fill="#60a5fa"/>
     </g>
 
     <!-- Outer Border -->
