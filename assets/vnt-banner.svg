@@ -43,9 +43,9 @@
     <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
 
     <!-- Subtle Bezier Routes -->
-    <path d="M 650 85 C 740 85, 795 148, 865 156" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
-    <path d="M 675 162 C 755 162, 795 162, 862 162" stroke="#60a5fa" stroke-opacity="0.34" stroke-width="1.5"/>
-    <path d="M 650 238 C 740 238, 795 178, 865 168" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M 705 85 C 770 85, 810 148, 865 156" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M 720 162 C 780 162, 815 162, 862 162" stroke="#60a5fa" stroke-opacity="0.34" stroke-width="1.5"/>
+    <path d="M 705 238 C 770 238, 810 178, 865 168" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="5 5"/>
 
     <!-- Left Content Block -->
     <g transform="translate(64, 52)">
@@ -59,7 +59,7 @@
       <text x="0" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">Vũ Ngọc Trường</text>
 
       <!-- Role Tagline -->
-      <text x="2" y="128" fill="#7dd3fc" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="15.5" font-weight="600" letter-spacing="0.4">Full-Stack Web · 3D Interactive UI · Automation APIs · AI Skills</text>
+      <text x="2" y="128" fill="#7dd3fc" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="600" letter-spacing="0.3">Full-Stack Web · 3D Interactive UI · Automation APIs · AI Skills</text>
 
       <!-- Concise Summary -->
       <text x="2" y="164" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
