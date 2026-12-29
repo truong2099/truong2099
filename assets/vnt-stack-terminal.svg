@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" fill="none" role="img" aria-label="VNT Stack &amp; AI Toolchain Terminal Monitor">
+  <defs>
+    <style>
+      .bar-shimmer { animation: barSweep 3.8s ease-in-out infinite; }
+      .bar-shimmer-2 { animation: barSweep 4.4s ease-in-out infinite 0.7s; }
+      .bar-shimmer-3 { animation: barSweep 4.1s ease-in-out infinite 1.4s; }
+      .ai-pulse-1 { animation: aiDot 2.2s ease-in-out infinite 0s; }
+      .ai-pulse-2 { animation: aiDot 2.2s ease-in-out infinite 0.5s; }
+      .ai-pulse-3 { animation: aiDot 2.2s ease-in-out infinite 1.0s; }
+      .ai-pulse-4 { animation: aiDot 2.2s ease-in-out infinite 1.5s; }
+      .t-beam { animation: tSweep 5.8s ease-in-out infinite; }
+      @keyframes barSweep {
+        0% { transform: translateX(-90px); opacity: 0; }
+        25% { opacity: 0.75; }
+        75% { opacity: 0.75; }
+        100% { transform: translateX(460px); opacity: 0; }
+      }
+      @keyframes aiDot {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes tSweep {
+        0% { transform: translateX(-300px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; }
+      }
+    </style>
+
+    <linearGradient id="sbg" x1="0" y1="0" x2="1200" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="55%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#080d1a"/>
+    </linearGradient>
+    <linearGradient id="sbeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sclip"><rect width="1200" height="296" rx="18"/></clipPath>
+    <clipPath id="b1"><rect x="30" y="96" width="442" height="7" rx="3.5"/></clipPath>
+    <clipPath id="b2"><rect x="30" y="138" width="415" height="7" rx="3.5"/></clipPath>
+    <clipPath id="b3"><rect x="30" y="180" width="405" height="7" rx="3.5"/></clipPath>
+    <clipPath id="b4"><rect x="30" y="222" width="424" height="7" rx="3.5"/></clipPath>
+    <clipPath id="b5"><rect x="30" y="264" width="434" height="7" rx="3.5"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sclip)">
+    <rect width="1200" height="296" fill="url(#sbg)"/>
+    <rect class="t-beam" x="0" y="0" width="280" height="2.6" fill="url(#sbeam)"/>
+
+    <!-- Titlebar -->
+    <rect x="0" y="0" width="1200" height="38" fill="#0d1426"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="24" cy="19" r="5" fill="#ef4444" fill-opacity="0.88"/>
+    <circle cx="42" cy="19" r="5" fill="#f59e0b" fill-opacity="0.88"/>
+    <circle cx="60" cy="19" r="5" fill="#22c55e" fill-opacity="0.88"/>
+    <text x="84" y="23.5" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12" font-weight="600">
+      <tspan fill="#38bdf8">truong2099@vnt:~$</tspan> vnt-stack --inspect --ai-toolchain
+    </text>
+    <text x="1174" y="23.5" text-anchor="end" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="11">SYSTEM MONITOR · v2.6</text>
+
+    <!-- Vertical Split -->
+    <line x1="540" y1="38" x2="540" y2="296" stroke="#1e293b" stroke-width="1.2"/>
+
+    <!-- ==================== LEFT: RUNTIME PROFICIENCY BARS ==================== -->
+    <text x="30" y="64" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">CORE ENGINEERING METRICS</text>
+
+    <!-- Row 1 -->
+    <text x="30" y="88" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">JavaScript (ES2024) · Node.js 22 LTS</text>
+    <text x="510" y="88" text-anchor="end" fill="#38bdf8" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700">95%</text>
+    <rect x="30" y="96" width="480" height="7" rx="3.5" fill="#131e36"/>
+    <rect x="30" y="96" width="442" height="7" rx="3.5" fill="url(#gBlue)"/>
+    <g clip-path="url(#b1)"><rect class="bar-shimmer" x="30" y="96" width="76" height="7" fill="url(#shine)"/></g>
+
+    <!-- Row 2 -->
+    <text x="30" y="130" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">Interactive 3D UI · Three.js · CSS3 Motion</text>
+    <text x="510" y="130" text-anchor="end" fill="#c084fc" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700">90%</text>
+    <rect x="30" y="138" width="480" height="7" rx="3.5" fill="#131e36"/>
+    <rect x="30" y="138" width="415" height="7" rx="3.5" fill="url(#gViolet)"/>
+    <g clip-path="url(#b2)"><rect class="bar-shimmer-2" x="30" y="138" width="76" height="7" fill="url(#shine)"/></g>
+
+    <!-- Row 3 -->
+    <text x="30" y="172" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">Python 3.12 · REST APIs · Automation Bots</text>
+    <text x="510" y="172" text-anchor="end" fill="#fbbf24" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700">88%</text>
+    <rect x="30" y="180" width="480" height="7" rx="3.5" fill="#131e36"/>
+    <rect x="30" y="180" width="405" height="7" rx="3.5" fill="url(#gAmber)"/>
+    <g clip-path="url(#b3)"><rect class="bar-shimmer-3" x="30" y="180" width="76" height="7" fill="url(#shine)"/></g>
+
+    <!-- Row 4 -->
+    <text x="30" y="214" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">Linux Ubuntu VPS · Nginx · Cloudflare SSL</text>
+    <text x="510" y="214" text-anchor="end" fill="#34d399" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700">92%</text>
+    <rect x="30" y="222" width="480" height="7" rx="3.5" fill="#131e36"/>
+    <rect x="30" y="222" width="424" height="7" rx="3.5" fill="url(#gGreen)"/>
+    <g clip-path="url(#b4)"><rect class="bar-shimmer" x="30" y="222" width="76" height="7" fill="url(#shine)"/></g>
+
+    <!-- Row 5 -->
+    <text x="30" y="256" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">AI Coding Agent Skills · Prompt Workflows</text>
+    <text x="510" y="256" text-anchor="end" fill="#67e8f9" font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700">94%</text>
+    <rect x="30" y="264" width="480" height="7" rx="3.5" fill="#131e36"/>
+    <rect x="30" y="264" width="434" height="7" rx="3.5" fill="url(#gCyan)"/>
+    <g clip-path="url(#b5)"><rect class="bar-shimmer-2" x="30" y="264" width="76" height="7" fill="url(#shine)"/></g>
+
+    <!-- ==================== RIGHT: STACK KEYCAPS & AI AGENTS ==================== -->
+    <text x="570" y="64" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">STACK &amp; INFRASTRUCTURE MODULES</text>
+
+    <!-- Row 1 of Stack Chips (4 tiles) -->
+    <g font-family="SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">
+      <rect x="570" y="76" width="142" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="586" cy="94" r="4" fill="#facc15"/>
+      <text x="598" y="98" fill="#f1f5f9">JavaScript</text>
+
+      <rect x="722" y="76" width="142" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="738" cy="94" r="4" fill="#22c55e"/>
+      <text x="750" y="98" fill="#f1f5f9">Node.js 22</text>
+
+      <rect x="874" y="76" width="142" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="890" cy="94" r="4" fill="#38bdf8"/>
+      <text x="902" y="98" fill="#f1f5f9">Python 3</text>
+
+      <rect x="1026" y="76" width="144" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="1042" cy="94" r="4" fill="#fb923c"/>
+      <text x="1054" y="98" fill="#f1f5f9">HTML5 / CSS</text>
+
+      <!-- Row 2 of Stack Chips (4 tiles) -->
+      <rect x="570" y="122" width="142" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="586" cy="140" r="4" fill="#a78bfa"/>
+      <text x="598" y="144" fill="#f1f5f9">Three.js 3D</text>
+
+      <rect x="722" y="122" width="142" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="738" cy="140" r="4" fill="#10b981"/>
+      <text x="750" y="144" fill="#f1f5f9">Nginx Proxy</text>
+
+      <rect x="874" y="122" width="142" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="890" cy="140" r="4" fill="#f59e0b"/>
+      <text x="902" y="144" fill="#f1f5f9">Ubuntu VPS</text>
+
+      <rect x="1026" y="122" width="144" height="36" rx="9" fill="#0f182e" stroke="#1e2d4d"/>
+      <circle cx="1042" cy="140" r="4" fill="#60a5fa"/>
+      <text x="1054" y="144" fill="#f1f5f9">REST API</text>
+    </g>
+
+    <!-- AI Agents Section -->
+    <text x="570" y="188" fill="#64748b" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">AI CODING AGENTS &amp; WORKFLOWS</text>
+
+    <g font-family="SFMono-Regular, Consolas, monospace">
+      <!-- Claude -->
+      <rect x="570" y="200" width="142" height="68" rx="11" fill="#111a33" stroke="#d97757" stroke-opacity="0.4"/>
+      <circle class="ai-pulse-1" cx="586" cy="218" r="4" fill="#fb923c"/>
+      <text x="598" y="222" fill="#f8fafc" font-size="12" font-weight="700">Claude</text>
+      <text x="582" y="246" fill="#94a3b8" font-size="10.2">Agent Skills</text>
+      <text x="582" y="259" fill="#fdba74" font-size="9.5">● ACTIVE</text>
+
+      <!-- Gemini -->
+      <rect x="722" y="200" width="142" height="68" rx="11" fill="#111a33" stroke="#60a5fa" stroke-opacity="0.45"/>
+      <circle class="ai-pulse-2" cx="738" cy="218" r="4" fill="#60a5fa"/>
+      <text x="750" y="222" fill="#f8fafc" font-size="12" font-weight="700">Gemini</text>
+      <text x="734" y="246" fill="#94a3b8" font-size="10.2">Antigravity</text>
+      <text x="734" y="259" fill="#93c5fd" font-size="9.5">● ACTIVE</text>
+
+      <!-- DeepSeek -->
+      <rect x="874" y="200" width="142" height="68" rx="11" fill="#111a33" stroke="#818cf8" stroke-opacity="0.45"/>
+      <circle class="ai-pulse-3" cx="890" cy="218" r="4" fill="#818cf8"/>
+      <text x="902" y="222" fill="#f8fafc" font-size="12" font-weight="700">DeepSeek</text>
+      <text x="886" y="246" fill="#94a3b8" font-size="10.2">Reasoning</text>
+      <text x="886" y="259" fill="#c4b5fd" font-size="9.5">● ACTIVE</text>
+
+      <!-- ChatGPT / Codex -->
+      <rect x="1026" y="200" width="144" height="68" rx="11" fill="#111a33" stroke="#34d399" stroke-opacity="0.42"/>
+      <circle class="ai-pulse-4" cx="1042" cy="218" r="4" fill="#34d399"/>
+      <text x="1054" y="222" fill="#f8fafc" font-size="12" font-weight="700">Codex</text>
+      <text x="1038" y="246" fill="#94a3b8" font-size="10.2">ChatGPT Dev</text>
+      <text x="1038" y="259" fill="#6ee7b7" font-size="9.5">● ACTIVE</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="294.5" rx="17.25" stroke="#334155" stroke-opacity="0.72" stroke-width="1.5"/>
+  </g>
+</svg>

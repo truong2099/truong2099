@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="30" viewBox="0 0 152 30" fill="none" role="img" aria-label="Zalo 0989.055.026">
+  <rect x="0.75" y="0.75" width="150.5" height="28.5" rx="8" fill="#0a1020" stroke="#16a34a" stroke-opacity="0.58" stroke-width="1.1"/>
+  <circle cx="12" cy="15" r="2.8" fill="#4ade80"/>
+  <text x="20" y="18.6" fill="#94a3b8" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" font-weight="600">Zalo</text>
+  <line x1="48" y1="7" x2="48" y2="23" stroke="#1e293b" stroke-width="1"/>
+  <text x="55" y="18.6" fill="#e2e8f0" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10" font-weight="600">0989.055.026</text>
+</svg>
